@@ -46,7 +46,7 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_lP4gosvOEfG1r4OX0zZhng" name="manage maintenance &amp; room turnaround" type="_Uj0zAMvOEfG1r4OX0zZhng" association="_lP35kMvOEfG1r4OX0zZhng"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_lP5HsMvOEfG1r4OX0zZhng" name="accomodation office staff" type="_h6F7cMvMEfG1r4OX0zZhng" association="_lP35kMvOEfG1r4OX0zZhng"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Actor" xmi:id="_24jAcMvOEfG1r4OX0zZhng" name="Student Subsystem"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_24jAcMvOEfG1r4OX0zZhng" name="University SIS"/>
   <packagedElement xmi:type="uml:Association" xmi:id="_9lQJAMvOEfG1r4OX0zZhng" memberEnd="_9lQwEsvOEfG1r4OX0zZhng _9lQwE8vOEfG1r4OX0zZhng">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_9lQwEMvOEfG1r4OX0zZhng" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_9lQwEcvOEfG1r4OX0zZhng" key="nature" value="UML_Nature"/>
@@ -54,7 +54,7 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_9lQwEsvOEfG1r4OX0zZhng" name="student subsystem" type="_24jAcMvOEfG1r4OX0zZhng" association="_9lQJAMvOEfG1r4OX0zZhng"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_9lQwE8vOEfG1r4OX0zZhng" name="manage room allocations &amp; applications" type="_q4MpcMvNEfG1r4OX0zZhng" association="_9lQJAMvOEfG1r4OX0zZhng"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Actor" xmi:id="_-MM0QMvOEfG1r4OX0zZhng" name="University SIS"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_-MM0QMvOEfG1r4OX0zZhng" name="Student Subsystem"/>
   <packagedElement xmi:type="uml:Association" xmi:id="_DgLPUMvPEfG1r4OX0zZhng" memberEnd="_DgMdccvPEfG1r4OX0zZhng _DgMdcsvPEfG1r4OX0zZhng">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_DgL2YMvPEfG1r4OX0zZhng" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_DgMdcMvPEfG1r4OX0zZhng" key="nature" value="UML_Nature"/>
