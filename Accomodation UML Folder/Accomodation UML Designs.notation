@@ -384,7 +384,7 @@
     </children>
     <children xmi:type="notation:Shape" xmi:id="_hXChgM1oEfG76fmHjEodWA" type="Actor_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_hXChgs1oEfG76fmHjEodWA" type="Actor_NameLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_hXChg81oEfG76fmHjEodWA" y="15"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_hXChg81oEfG76fmHjEodWA" x="-20" y="140"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_hXChhM1oEfG76fmHjEodWA" type="Actor_StereotypeLabel">
         <layoutConstraint xmi:type="notation:Location" xmi:id="_hXChhc1oEfG76fmHjEodWA" x="20" y="100"/>
@@ -744,7 +744,7 @@
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_2YjP1c2REfG76fmHjEodWA" type="Include_StereotypeLabel">
         <styles xmi:type="notation:BooleanValueStyle" xmi:id="_24Iu0c2REfG76fmHjEodWA" name="IS_UPDATED_POSITION" booleanValue="true"/>
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_2YjP1s2REfG76fmHjEodWA" x="-18" y="-14"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_2YjP1s2REfG76fmHjEodWA" x="-35" y="-23"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_2YjP0c2REfG76fmHjEodWA"/>
       <element xmi:type="uml:Include" href="Accomodation%20UML%20Designs.uml#_2YaF4M2REfG76fmHjEodWA"/>
