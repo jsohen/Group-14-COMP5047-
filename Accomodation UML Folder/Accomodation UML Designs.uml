@@ -67,7 +67,7 @@
       <extend xmi:type="uml:Extend" xmi:id="_18-uIM2REfG76fmHjEodWA" extendedCase="_uaCFoM2HEfG76fmHjEodWA" extensionLocation="_18-uIc2REfG76fmHjEodWA"/>
     </ownedUseCase>
   </packagedElement>
-  <packagedElement xmi:type="uml:Actor" xmi:id="_hW_eMM1oEfG76fmHjEodWA" name="Accomodation Staf"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_hW_eMM1oEfG76fmHjEodWA" name="Accomodation Staff"/>
   <packagedElement xmi:type="uml:Association" xmi:id="_yY-hEM1_EfG76fmHjEodWA" memberEnd="_yZEnsM1_EfG76fmHjEodWA _yZFOwM1_EfG76fmHjEodWA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_yZA9UM1_EfG76fmHjEodWA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_yZA9Uc1_EfG76fmHjEodWA" key="nature" value="UML_Nature"/>
