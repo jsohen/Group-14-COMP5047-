@@ -4,7 +4,98 @@
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
   <packagedElement xmi:type="uml:Interaction" xmi:id="_8n0fIMvIEfG1r4OX0zZhng" name="Interaction1"/>
-  <packagedElement xmi:type="uml:Activity" xmi:id="_8oJPQMvIEfG1r4OX0zZhng" name="Activity2"/>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_8oJPQMvIEfG1r4OX0zZhng" name="Dispatch And Track Contractor (FR-AO-4.3)" node="_1F2rEM5QEfG-5ePgcgt5zQ _yrjL0M5QEfG-5ePgcgt5zQ _cifNgM5REfG-5ePgcgt5zQ _xTbs4M5REfG-5ePgcgt5zQ _D8LJoM5SEfG-5ePgcgt5zQ _pjpZ4M5VEfG-5ePgcgt5zQ _uwNlYM5VEfG-5ePgcgt5zQ _J2f2MM5WEfG-5ePgcgt5zQ _heV0wM5XEfG-5ePgcgt5zQ _qQZgQM5XEfG-5ePgcgt5zQ _yKg3IM5XEfG-5ePgcgt5zQ _611ogM5XEfG-5ePgcgt5zQ _D5fvcM5aEfG-5ePgcgt5zQ _NiK54M5aEfG-5ePgcgt5zQ _a81vQM5aEfG-5ePgcgt5zQ _udVTYM5aEfG-5ePgcgt5zQ _9uLAMM5aEfG-5ePgcgt5zQ _eO1kIM5dEfG-5ePgcgt5zQ _B8KjQM5eEfG-5ePgcgt5zQ _iliCIM5eEfG-5ePgcgt5zQ _q_5mYM5eEfG-5ePgcgt5zQ _BbLgoM5fEfG-5ePgcgt5zQ _MCGcAM5fEfG-5ePgcgt5zQ __FF9kM5fEfG-5ePgcgt5zQ _RCtZsM5gEfG-5ePgcgt5zQ _p8k2QM5gEfG-5ePgcgt5zQ _x9f_wM5gEfG-5ePgcgt5zQ _PiDCwM5hEfG-5ePgcgt5zQ _YMVSUM5hEfG-5ePgcgt5zQ _d37jMM5hEfG-5ePgcgt5zQ _mT2moM5hEfG-5ePgcgt5zQ _sZ1GYM5hEfG-5ePgcgt5zQ _xhOeAM5hEfG-5ePgcgt5zQ" group="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Accomodation%20Staff">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_MFf2oM5REfG-5ePgcgt5zQ" target="_1F2rEM5QEfG-5ePgcgt5zQ" source="_yrjL0M5QEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_ouDygM5REfG-5ePgcgt5zQ" target="_cifNgM5REfG-5ePgcgt5zQ" source="_1F2rEM5QEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Q1wrMM5SEfG-5ePgcgt5zQ" name="" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_D8LJoM5SEfG-5ePgcgt5zQ" source="_xTbs4M5REfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_2LS24M5VEfG-5ePgcgt5zQ" name="Incomplete" target="_uwNlYM5VEfG-5ePgcgt5zQ" source="_D8LJoM5SEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_CQkmoM5WEfG-5ePgcgt5zQ" target="_pjpZ4M5VEfG-5ePgcgt5zQ" source="_uwNlYM5VEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_ExfrQM5WEfG-5ePgcgt5zQ" target="_xTbs4M5REfG-5ePgcgt5zQ" source="_pjpZ4M5VEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_RjIKsM5WEfG-5ePgcgt5zQ" name="Complete" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_J2f2MM5WEfG-5ePgcgt5zQ" source="_D8LJoM5SEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_lnSnIM5XEfG-5ePgcgt5zQ" target="_heV0wM5XEfG-5ePgcgt5zQ" source="_J2f2MM5WEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_wl0KMM5XEfG-5ePgcgt5zQ" target="_qQZgQM5XEfG-5ePgcgt5zQ" source="_heV0wM5XEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_3lZygM5XEfG-5ePgcgt5zQ" target="_yKg3IM5XEfG-5ePgcgt5zQ" source="_qQZgQM5XEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_GDp54M5aEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_D5fvcM5aEfG-5ePgcgt5zQ" source="_611ogM5XEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_fdqPEM5aEfG-5ePgcgt5zQ" target="_a81vQM5aEfG-5ePgcgt5zQ" source="_NiK54M5aEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_62EKoM5aEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_udVTYM5aEfG-5ePgcgt5zQ" source="_a81vQM5aEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_tX0nYM5bEfG-5ePgcgt5zQ" name="No" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_9uLAMM5aEfG-5ePgcgt5zQ" source="_udVTYM5aEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_xqf9gM5bEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_a81vQM5aEfG-5ePgcgt5zQ" source="_9uLAMM5aEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_shOrsM5dEfG-5ePgcgt5zQ" name="Yes" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_eO1kIM5dEfG-5ePgcgt5zQ" source="_udVTYM5aEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_JUro8M5eEfG-5ePgcgt5zQ" target="_B8KjQM5eEfG-5ePgcgt5zQ" source="_eO1kIM5dEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_OvymwM5eEfG-5ePgcgt5zQ" target="_611ogM5XEfG-5ePgcgt5zQ" source="_yKg3IM5XEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_RShCMM5eEfG-5ePgcgt5zQ" target="_NiK54M5aEfG-5ePgcgt5zQ" source="_D5fvcM5aEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_UjfDsM5eEfG-5ePgcgt5zQ" target="_xTbs4M5REfG-5ePgcgt5zQ" source="_cifNgM5REfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_nS37AM5eEfG-5ePgcgt5zQ" target="_iliCIM5eEfG-5ePgcgt5zQ" source="_B8KjQM5eEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_5mNvgM5eEfG-5ePgcgt5zQ" target="_q_5mYM5eEfG-5ePgcgt5zQ" source="_iliCIM5eEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_J3e-kM5fEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_BbLgoM5fEfG-5ePgcgt5zQ" source="_q_5mYM5eEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_S5cHQM5fEfG-5ePgcgt5zQ" name="No" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_MCGcAM5fEfG-5ePgcgt5zQ" source="_BbLgoM5fEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_XV2BIM5fEfG-5ePgcgt5zQ" name="No" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_q_5mYM5eEfG-5ePgcgt5zQ" source="_MCGcAM5fEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_NAC1gM5gEfG-5ePgcgt5zQ" name="Yes" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="__FF9kM5fEfG-5ePgcgt5zQ" source="_MCGcAM5fEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_vA2ocM5gEfG-5ePgcgt5zQ" target="_p8k2QM5gEfG-5ePgcgt5zQ" source="__FF9kM5fEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_27VywM5gEfG-5ePgcgt5zQ" target="_x9f_wM5gEfG-5ePgcgt5zQ" source="_p8k2QM5gEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_3ronQM5gEfG-5ePgcgt5zQ" target="_q_5mYM5eEfG-5ePgcgt5zQ" source="_x9f_wM5gEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_I0jQAM5hEfG-5ePgcgt5zQ" name="Yes" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_RCtZsM5gEfG-5ePgcgt5zQ" source="_BbLgoM5fEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Wi-u4M5hEfG-5ePgcgt5zQ" target="_PiDCwM5hEfG-5ePgcgt5zQ" source="_RCtZsM5gEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_bLRIoM5hEfG-5ePgcgt5zQ" target="_YMVSUM5hEfG-5ePgcgt5zQ" source="_PiDCwM5hEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_lcA_sM5hEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem" target="_d37jMM5hEfG-5ePgcgt5zQ" source="_YMVSUM5hEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_q7lmwM5hEfG-5ePgcgt5zQ" target="_mT2moM5hEfG-5ePgcgt5zQ" source="_d37jMM5hEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_wKfUkM5hEfG-5ePgcgt5zQ" target="_sZ1GYM5hEfG-5ePgcgt5zQ" source="_mT2moM5hEfG-5ePgcgt5zQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_7OXRsM5hEfG-5ePgcgt5zQ" target="_xhOeAM5hEfG-5ePgcgt5zQ" source="_sZ1GYM5hEfG-5ePgcgt5zQ"/>
+    <group xmi:type="uml:ActivityPartition" name="Accomodation Staff" node="_1F2rEM5QEfG-5ePgcgt5zQ _uwNlYM5VEfG-5ePgcgt5zQ _qQZgQM5XEfG-5ePgcgt5zQ _iliCIM5eEfG-5ePgcgt5zQ _x9f_wM5gEfG-5ePgcgt5zQ _sZ1GYM5hEfG-5ePgcgt5zQ">
+      <subpartition xmi:type="uml:ActivityPartition" name="Unidorm Accomodation Office Subsystem" node="_xTbs4M5REfG-5ePgcgt5zQ _D8LJoM5SEfG-5ePgcgt5zQ _J2f2MM5WEfG-5ePgcgt5zQ _611ogM5XEfG-5ePgcgt5zQ _D5fvcM5aEfG-5ePgcgt5zQ _a81vQM5aEfG-5ePgcgt5zQ _udVTYM5aEfG-5ePgcgt5zQ _9uLAMM5aEfG-5ePgcgt5zQ _eO1kIM5dEfG-5ePgcgt5zQ _q_5mYM5eEfG-5ePgcgt5zQ _BbLgoM5fEfG-5ePgcgt5zQ _MCGcAM5fEfG-5ePgcgt5zQ __FF9kM5fEfG-5ePgcgt5zQ _RCtZsM5gEfG-5ePgcgt5zQ _YMVSUM5hEfG-5ePgcgt5zQ _d37jMM5hEfG-5ePgcgt5zQ" edge="_Q1wrMM5SEfG-5ePgcgt5zQ _RjIKsM5WEfG-5ePgcgt5zQ _GDp54M5aEfG-5ePgcgt5zQ _62EKoM5aEfG-5ePgcgt5zQ _tX0nYM5bEfG-5ePgcgt5zQ _xqf9gM5bEfG-5ePgcgt5zQ _shOrsM5dEfG-5ePgcgt5zQ _J3e-kM5fEfG-5ePgcgt5zQ _S5cHQM5fEfG-5ePgcgt5zQ _XV2BIM5fEfG-5ePgcgt5zQ _NAC1gM5gEfG-5ePgcgt5zQ _I0jQAM5hEfG-5ePgcgt5zQ _lcA_sM5hEfG-5ePgcgt5zQ"/>
+    </group>
+    <node xmi:type="uml:InitialNode" xmi:id="_yrjL0M5QEfG-5ePgcgt5zQ" name="" outgoing="_MFf2oM5REfG-5ePgcgt5zQ"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_1F2rEM5QEfG-5ePgcgt5zQ" name="Select escalated maintenance request " incoming="_MFf2oM5REfG-5ePgcgt5zQ" outgoing="_ouDygM5REfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Accomodation%20Staff"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_cifNgM5REfG-5ePgcgt5zQ" name="Escalated maintenance request" incoming="_ouDygM5REfG-5ePgcgt5zQ" outgoing="_UjfDsM5eEfG-5ePgcgt5zQ">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_cihpwM5REfG-5ePgcgt5zQ" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_xTbs4M5REfG-5ePgcgt5zQ" name="Load request and validate erquired details" incoming="_ExfrQM5WEfG-5ePgcgt5zQ _UjfDsM5eEfG-5ePgcgt5zQ" outgoing="_Q1wrMM5SEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_D8LJoM5SEfG-5ePgcgt5zQ" name="Details Complete?" incoming="_Q1wrMM5SEfG-5ePgcgt5zQ" outgoing="_2LS24M5VEfG-5ePgcgt5zQ _RjIKsM5WEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_pjpZ4M5VEfG-5ePgcgt5zQ" name="Update request details" incoming="_CQkmoM5WEfG-5ePgcgt5zQ" outgoing="_ExfrQM5WEfG-5ePgcgt5zQ">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_pjpZ4c5VEfG-5ePgcgt5zQ" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_uwNlYM5VEfG-5ePgcgt5zQ" name="Correct missing details and resubmit " incoming="_2LS24M5VEfG-5ePgcgt5zQ" outgoing="_CQkmoM5WEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Accomodation%20Staff"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_J2f2MM5WEfG-5ePgcgt5zQ" name="Create draft contractor work order" incoming="_RjIKsM5WEfG-5ePgcgt5zQ" outgoing="_lnSnIM5XEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_heV0wM5XEfG-5ePgcgt5zQ" name="Draft work order" incoming="_lnSnIM5XEfG-5ePgcgt5zQ" outgoing="_wl0KMM5XEfG-5ePgcgt5zQ">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_heV0wc5XEfG-5ePgcgt5zQ" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_qQZgQM5XEfG-5ePgcgt5zQ" name="Review work scope and select contractor" incoming="_wl0KMM5XEfG-5ePgcgt5zQ" outgoing="_3lZygM5XEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Accomodation%20Staff"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_yKg3IM5XEfG-5ePgcgt5zQ" name="Contractor and agreed scope" incoming="_3lZygM5XEfG-5ePgcgt5zQ" outgoing="_OvymwM5eEfG-5ePgcgt5zQ">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_yKg3Ic5XEfG-5ePgcgt5zQ" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_611ogM5XEfG-5ePgcgt5zQ" name="Record contractor assignment and set SLA target" incoming="_OvymwM5eEfG-5ePgcgt5zQ" outgoing="_GDp54M5aEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_D5fvcM5aEfG-5ePgcgt5zQ" name="Create dispatch command with a stable request key" incoming="_GDp54M5aEfG-5ePgcgt5zQ" outgoing="_RShCMM5eEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_NiK54M5aEfG-5ePgcgt5zQ" name="Disptach command (Indempotency key)" incoming="_RShCMM5eEfG-5ePgcgt5zQ" outgoing="_fdqPEM5aEfG-5ePgcgt5zQ">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_NiK54c5aEfG-5ePgcgt5zQ" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_a81vQM5aEfG-5ePgcgt5zQ" name="Send work order through contractor integration" incoming="_fdqPEM5aEfG-5ePgcgt5zQ _xqf9gM5bEfG-5ePgcgt5zQ" outgoing="_62EKoM5aEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_udVTYM5aEfG-5ePgcgt5zQ" name="Acknowledgment Received?" incoming="_62EKoM5aEfG-5ePgcgt5zQ" outgoing="_tX0nYM5bEfG-5ePgcgt5zQ _shOrsM5dEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_9uLAMM5aEfG-5ePgcgt5zQ" name="Keep queud and retry with same key" incoming="_tX0nYM5bEfG-5ePgcgt5zQ" outgoing="_xqf9gM5bEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_eO1kIM5dEfG-5ePgcgt5zQ" name="Record acknowledgement and mark work order dispatched" visibility="private" incoming="_shOrsM5dEfG-5ePgcgt5zQ" outgoing="_JUro8M5eEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_B8KjQM5eEfG-5ePgcgt5zQ" name="Dispatch status and SLA deadline" incoming="_JUro8M5eEfG-5ePgcgt5zQ" outgoing="_nS37AM5eEfG-5ePgcgt5zQ">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_B8KjQc5eEfG-5ePgcgt5zQ" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_iliCIM5eEfG-5ePgcgt5zQ" name="Review dispatch information" incoming="_nS37AM5eEfG-5ePgcgt5zQ" outgoing="_5mNvgM5eEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Accomodation%20Staff"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_q_5mYM5eEfG-5ePgcgt5zQ" name="Review progress update and monitor the SLA" visibility="private" incoming="_5mNvgM5eEfG-5ePgcgt5zQ _XV2BIM5fEfG-5ePgcgt5zQ _3ronQM5gEfG-5ePgcgt5zQ" outgoing="_J3e-kM5fEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_BbLgoM5fEfG-5ePgcgt5zQ" name="" incoming="_J3e-kM5fEfG-5ePgcgt5zQ" outgoing="_S5cHQM5fEfG-5ePgcgt5zQ _I0jQAM5hEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_MCGcAM5fEfG-5ePgcgt5zQ" name="" incoming="_S5cHQM5fEfG-5ePgcgt5zQ" outgoing="_XV2BIM5fEfG-5ePgcgt5zQ _NAC1gM5gEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="__FF9kM5fEfG-5ePgcgt5zQ" name="Record breach/alert staff" visibility="private" incoming="_NAC1gM5gEfG-5ePgcgt5zQ" outgoing="_vA2ocM5gEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_RCtZsM5gEfG-5ePgcgt5zQ" name="Record completion and recieve contractor invoice" visibility="private" incoming="_I0jQAM5hEfG-5ePgcgt5zQ" outgoing="_Wi-u4M5hEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_p8k2QM5gEfG-5ePgcgt5zQ" name="SLA breach alert" incoming="_vA2ocM5gEfG-5ePgcgt5zQ" outgoing="_27VywM5gEfG-5ePgcgt5zQ">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_p8k2Qc5gEfG-5ePgcgt5zQ" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_x9f_wM5gEfG-5ePgcgt5zQ" name="Review SLA alert and follow up" incoming="_27VywM5gEfG-5ePgcgt5zQ" outgoing="_3ronQM5gEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Accomodation%20Staff"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_PiDCwM5hEfG-5ePgcgt5zQ" name="Contractor invoice" incoming="_Wi-u4M5hEfG-5ePgcgt5zQ" outgoing="_bLRIoM5hEfG-5ePgcgt5zQ">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_PiDCwc5hEfG-5ePgcgt5zQ" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_YMVSUM5hEfG-5ePgcgt5zQ" name="Log invoice against work order budget" visibility="private" incoming="_bLRIoM5hEfG-5ePgcgt5zQ" outgoing="_lcA_sM5hEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_d37jMM5hEfG-5ePgcgt5zQ" name="Close work order and store final SLA and invoice staus" visibility="private" incoming="_lcA_sM5hEfG-5ePgcgt5zQ" outgoing="_q7lmwM5hEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Unidorm%20Accomodation%20Office%20Subsystem"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_mT2moM5hEfG-5ePgcgt5zQ" name="Final work order status" incoming="_q7lmwM5hEfG-5ePgcgt5zQ" outgoing="_wKfUkM5hEfG-5ePgcgt5zQ">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_mT2moc5hEfG-5ePgcgt5zQ" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_sZ1GYM5hEfG-5ePgcgt5zQ" name="Review work order closure" incoming="_wKfUkM5hEfG-5ePgcgt5zQ" outgoing="_7OXRsM5hEfG-5ePgcgt5zQ" inPartition="//Dispatch%20And%20Track%20Contractor%20(FR-AO-4.3)/Accomodation%20Staff"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_xhOeAM5hEfG-5ePgcgt5zQ" name="" incoming="_7OXRsM5hEfG-5ePgcgt5zQ"/>
+  </packagedElement>
   <packagedElement xmi:type="uml:Artifact" xmi:id="_NavLIM1oEfG76fmHjEodWA" name="Unidorm_Accomodation_Portal-AccomodationStaff" useCase="__Wk9wM1wEfG76fmHjEodWA _bKxA8M1yEfG76fmHjEodWA _OzidMM2AEfG76fmHjEodWA _W8-pgM2AEfG76fmHjEodWA _a83KAM2BEfG76fmHjEodWA _Fxb4oM2CEfG76fmHjEodWA _SNl3UM2CEfG76fmHjEodWA _mLc3cM2DEfG76fmHjEodWA _GgaMkM2EEfG76fmHjEodWA _Q-DQIM2EEfG76fmHjEodWA _bCyEcM2EEfG76fmHjEodWA _rVUe0M2EEfG76fmHjEodWA _kwiRQM2GEfG76fmHjEodWA _1ghcoM2GEfG76fmHjEodWA _uaCFoM2HEfG76fmHjEodWA __FIJ8M2HEfG76fmHjEodWA _DV8e4M2IEfG76fmHjEodWA _KnlggM2IEfG76fmHjEodWA _Iph0MM2PEfG76fmHjEodWA _I9US4M2PEfG76fmHjEodWA _ZO7qwM2QEfG76fmHjEodWA _ZfMUUM2QEfG76fmHjEodWA _ZxPtoM2QEfG76fmHjEodWA">
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="__Wk9wM1wEfG76fmHjEodWA" name="ManageRoomInventoryAndPricing" subject="_NavLIM1oEfG76fmHjEodWA"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_WLDlsM1yEfG76fmHjEodWA" name="CopyOf_ManageRoomInventoryPricing_1"/>
