@@ -1,30 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML">
-  <notation:Diagram xmi:id="_8oAFUMvIEfG1r4OX0zZhng" type="PapyrusUMLSequenceDiagram" name="Sequence Diagram" measurementUnit="Pixel">
-    <children xmi:type="notation:Shape" xmi:id="_8oAFUcvIEfG1r4OX0zZhng" type="Interaction_Shape">
-      <children xmi:type="notation:DecorationNode" xmi:id="_8oAFUsvIEfG1r4OX0zZhng" type="Interaction_NameLabel"/>
-      <children xmi:type="notation:BasicCompartment" xmi:id="_8oAFU8vIEfG1r4OX0zZhng" type="Interaction_SubfragmentCompartment">
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8oAFVMvIEfG1r4OX0zZhng"/>
-      </children>
-      <element xmi:type="uml:Interaction" href="Accomodation%20UML%20Designs.uml#_8n0fIMvIEfG1r4OX0zZhng"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8oAFVcvIEfG1r4OX0zZhng"/>
-    </children>
-    <styles xmi:type="notation:StringValueStyle" xmi:id="_8oAFVsvIEfG1r4OX0zZhng" name="diagram_compatibility_version" stringValue="1.4.0"/>
-    <styles xmi:type="notation:DiagramStyle" xmi:id="_8oAFV8vIEfG1r4OX0zZhng"/>
-    <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_8oAFWMvIEfG1r4OX0zZhng" diagramKindId="org.eclipse.papyrus.uml.diagram.sequence">
-      <owner xmi:type="uml:Model" href="Accomodation%20UML%20Designs.uml#_8lF7QMvIEfG1r4OX0zZhng"/>
-    </styles>
-    <element xmi:type="uml:Interaction" href="Accomodation%20UML%20Designs.uml#_8n0fIMvIEfG1r4OX0zZhng"/>
-  </notation:Diagram>
-  <notation:Diagram xmi:id="_8oGzAMvIEfG1r4OX0zZhng" type="PapyrusUMLComponentDiagram" name="Component Diagram" measurementUnit="Pixel">
-    <styles xmi:type="notation:StringValueStyle" xmi:id="_8oGzAcvIEfG1r4OX0zZhng" name="diagram_compatibility_version" stringValue="1.4.0"/>
-    <styles xmi:type="notation:DiagramStyle" xmi:id="_8oGzAsvIEfG1r4OX0zZhng"/>
-    <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_8oGzA8vIEfG1r4OX0zZhng" diagramKindId="org.eclipse.papyrus.uml.diagram.component.root.package">
-      <owner xmi:type="uml:Model" href="Accomodation%20UML%20Designs.uml#_8lF7QMvIEfG1r4OX0zZhng"/>
-    </styles>
-    <element xmi:type="uml:Model" href="Accomodation%20UML%20Designs.uml#_8lF7QMvIEfG1r4OX0zZhng"/>
-  </notation:Diagram>
   <notation:Diagram xmi:id="_8oIBIMvIEfG1r4OX0zZhng" type="PapyrusUMLClassDiagram" name="Class Diagram" measurementUnit="Pixel">
+    <children xmi:type="notation:Shape" xmi:id="_RUVmkNLREfGpL6rgBrMfMA" type="Comment_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_RUWNoNLREfGpL6rgBrMfMA" type="Comment_BodyLabel"/>
+      <element xmi:type="uml:Comment" href="Accomodation%20UML%20Designs.uml#_RUTxYNLREfGpL6rgBrMfMA"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RUVmkdLREfGpL6rgBrMfMA" x="160" y="240" width="281" height="81"/>
+    </children>
     <styles xmi:type="notation:StringValueStyle" xmi:id="_8oIBIcvIEfG1r4OX0zZhng" name="diagram_compatibility_version" stringValue="1.4.0"/>
     <styles xmi:type="notation:DiagramStyle" xmi:id="_8oIBIsvIEfG1r4OX0zZhng"/>
     <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_8oIBI8vIEfG1r4OX0zZhng" diagramKindId="org.eclipse.papyrus.uml.diagram.class">
@@ -741,10 +722,38 @@
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZV_3T9LOEfGpL6rgBrMfMA"/>
       </children>
       <children xmi:type="notation:BasicCompartment" xmi:id="_ZV_3UNLOEfGpL6rgBrMfMA" type="Activity_ActivityNodeCompartment">
+        <children xmi:type="notation:Shape" xmi:id="_1Q0t8NLPEfGpL6rgBrMfMA" type="ActivityPartition_Shape">
+          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_9w1AINLPEfGpL6rgBrMfMA" source="PapyrusCSSForceValue">
+            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_9w1AIdLPEfGpL6rgBrMfMA" key="fillColor" value="true"/>
+          </eAnnotations>
+          <children xmi:type="notation:DecorationNode" xmi:id="_1Q1VANLPEfGpL6rgBrMfMA" type="ActivityPartition_NameLabel"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_1Q1VAdLPEfGpL6rgBrMfMA" type="ActivityPartition_FloatingNameLabel">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_1Q1VAtLPEfGpL6rgBrMfMA" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="_1Q1VA9LPEfGpL6rgBrMfMA" type="ActivityPartition_ActivityNodeCompartment">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1Q1VBNLPEfGpL6rgBrMfMA"/>
+          </children>
+          <element xmi:type="uml:ActivityPartition" href="Accomodation%20UML%20Designs.uml#_1QvOYNLPEfGpL6rgBrMfMA"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1Q0t8dLPEfGpL6rgBrMfMA" x="95" y="28" width="261" height="801"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="___LuENLPEfGpL6rgBrMfMA" type="ActivityPartition_Shape">
+          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_FJPYINLQEfGpL6rgBrMfMA" source="PapyrusCSSForceValue">
+            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_FJP_MNLQEfGpL6rgBrMfMA" key="fillColor" value="true"/>
+          </eAnnotations>
+          <children xmi:type="notation:DecorationNode" xmi:id="___MVINLPEfGpL6rgBrMfMA" type="ActivityPartition_NameLabel"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="___MVIdLPEfGpL6rgBrMfMA" type="ActivityPartition_FloatingNameLabel">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="___MVItLPEfGpL6rgBrMfMA" y="15"/>
+          </children>
+          <children xmi:type="notation:BasicCompartment" xmi:id="___MVI9LPEfGpL6rgBrMfMA" type="ActivityPartition_ActivityNodeCompartment">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="___MVJNLPEfGpL6rgBrMfMA"/>
+          </children>
+          <element xmi:type="uml:ActivityPartition" href="Accomodation%20UML%20Designs.uml#___JR0NLPEfGpL6rgBrMfMA"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="___LuEdLPEfGpL6rgBrMfMA" x="555" y="28" width="360" height="800"/>
+        </children>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZV_3UdLOEfGpL6rgBrMfMA"/>
       </children>
       <element xmi:type="uml:Activity" href="Accomodation%20UML%20Designs.uml#_XzHvQNLOEfGpL6rgBrMfMA"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZV_3UtLOEfGpL6rgBrMfMA"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZV_3UtLOEfGpL6rgBrMfMA" width="981" height="941"/>
     </children>
     <styles xmi:type="notation:StringValueStyle" xmi:id="_ZV_3U9LOEfGpL6rgBrMfMA" name="diagram_compatibility_version" stringValue="1.4.0"/>
     <styles xmi:type="notation:DiagramStyle" xmi:id="_ZV_3VNLOEfGpL6rgBrMfMA"/>
@@ -752,5 +761,61 @@
       <owner xmi:type="uml:Model" href="Accomodation%20UML%20Designs.uml#_8lF7QMvIEfG1r4OX0zZhng"/>
     </styles>
     <element xmi:type="uml:Activity" href="Accomodation%20UML%20Designs.uml#_XzHvQNLOEfGpL6rgBrMfMA"/>
+  </notation:Diagram>
+  <notation:Diagram xmi:id="_9LY7UNLQEfGpL6rgBrMfMA" type="PapyrusUMLSequenceDiagram" name="Sequence Diagram" measurementUnit="Pixel">
+    <children xmi:type="notation:Shape" xmi:id="_9LY7UdLQEfGpL6rgBrMfMA" type="Interaction_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_9LY7UtLQEfGpL6rgBrMfMA" type="Interaction_NameLabel"/>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_9LY7U9LQEfGpL6rgBrMfMA" type="Interaction_SubfragmentCompartment">
+        <children xmi:type="notation:Shape" xmi:id="_TYczYNLREfGpL6rgBrMfMA" type="InteractionUse_Shape">
+          <children xmi:type="notation:DecorationNode" xmi:id="_TYczY9LREfGpL6rgBrMfMA" type="InteractionUse_NameLabel"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_TYdacNLREfGpL6rgBrMfMA" type="InteractionUse_TypeLabel"/>
+          <styles xmi:type="notation:HintedDiagramLinkStyle" xmi:id="_TYczYdLREfGpL6rgBrMfMA"/>
+          <element xmi:type="uml:InteractionUse" href="Accomodation%20UML%20Designs.uml#_TYX64NLREfGpL6rgBrMfMA"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TYczYtLREfGpL6rgBrMfMA" x="214" y="136" width="101" height="121"/>
+        </children>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9LY7VNLQEfGpL6rgBrMfMA"/>
+      </children>
+      <element xmi:type="uml:Interaction" href="Accomodation%20UML%20Designs.uml#_8f010NLQEfGpL6rgBrMfMA"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9LY7VdLQEfGpL6rgBrMfMA"/>
+    </children>
+    <styles xmi:type="notation:StringValueStyle" xmi:id="_9LY7VtLQEfGpL6rgBrMfMA" name="diagram_compatibility_version" stringValue="1.4.0"/>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_9LY7V9LQEfGpL6rgBrMfMA"/>
+    <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_9LY7WNLQEfGpL6rgBrMfMA" diagramKindId="org.eclipse.papyrus.uml.diagram.sequence">
+      <owner xmi:type="uml:Model" href="Accomodation%20UML%20Designs.uml#_8lF7QMvIEfG1r4OX0zZhng"/>
+    </styles>
+    <element xmi:type="uml:Interaction" href="Accomodation%20UML%20Designs.uml#_8f010NLQEfGpL6rgBrMfMA"/>
+  </notation:Diagram>
+  <notation:Diagram xmi:id="_FyhJMNLREfGpL6rgBrMfMA" type="PapyrusUMLComponentDiagram" name="Component Diagram" measurementUnit="Pixel">
+    <children xmi:type="notation:Shape" xmi:id="_UlhqgNLREfGpL6rgBrMfMA" type="Comment_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_UlhqgtLREfGpL6rgBrMfMA" type="Comment_BodyLabel"/>
+      <element xmi:type="uml:Comment" href="Accomodation%20UML%20Designs.uml#_UlgcYNLREfGpL6rgBrMfMA"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UlhqgdLREfGpL6rgBrMfMA" x="240" y="200"/>
+    </children>
+    <children xmi:type="notation:Shape" xmi:id="_GuP8MNLSEfG8QYj2M5FvBg" type="Interface_ClassifierShape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_GuRKUNLSEfG8QYj2M5FvBg" type="Interface_ClassifierNameLabel"/>
+      <children xmi:type="notation:DecorationNode" xmi:id="_GuRKUdLSEfG8QYj2M5FvBg" type="Interface_ClassifierFloatingNameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_GuRKUtLSEfG8QYj2M5FvBg" y="15"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_GuRxYNLSEfG8QYj2M5FvBg" type="Interface_AttributeCompartment">
+        <styles xmi:type="notation:TitleStyle" xmi:id="_GuRxYdLSEfG8QYj2M5FvBg"/>
+        <styles xmi:type="notation:SortingStyle" xmi:id="_GuRxYtLSEfG8QYj2M5FvBg"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_GuRxY9LSEfG8QYj2M5FvBg"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GuRxZNLSEfG8QYj2M5FvBg"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_GuRxZdLSEfG8QYj2M5FvBg" type="Interface_OperationCompartment">
+        <styles xmi:type="notation:TitleStyle" xmi:id="_GuRxZtLSEfG8QYj2M5FvBg"/>
+        <styles xmi:type="notation:SortingStyle" xmi:id="_GuRxZ9LSEfG8QYj2M5FvBg"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_GuRxaNLSEfG8QYj2M5FvBg"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GuRxadLSEfG8QYj2M5FvBg"/>
+      </children>
+      <element xmi:type="uml:Interface" href="Accomodation%20UML%20Designs.uml#_GuKcoNLSEfG8QYj2M5FvBg"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GuP8MdLSEfG8QYj2M5FvBg" x="340" y="300"/>
+    </children>
+    <styles xmi:type="notation:StringValueStyle" xmi:id="_FyhJMdLREfGpL6rgBrMfMA" name="diagram_compatibility_version" stringValue="1.4.0"/>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_FyhJMtLREfGpL6rgBrMfMA"/>
+    <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_FyhJM9LREfGpL6rgBrMfMA" diagramKindId="org.eclipse.papyrus.uml.diagram.component.root.package">
+      <owner xmi:type="uml:Model" href="Accomodation%20UML%20Designs.uml#_8lF7QMvIEfG1r4OX0zZhng"/>
+    </styles>
+    <element xmi:type="uml:Model" href="Accomodation%20UML%20Designs.uml#_8lF7QMvIEfG1r4OX0zZhng"/>
   </notation:Diagram>
 </xmi:XMI>
