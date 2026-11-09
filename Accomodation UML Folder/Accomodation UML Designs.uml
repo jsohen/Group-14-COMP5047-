@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_8lF7QMvIEfG1r4OX0zZhng" name="Accomodation UML Designs">
   <ownedComment xmi:type="uml:Comment" xmi:id="_RUTxYNLREfGpL6rgBrMfMA"/>
-  <ownedComment xmi:type="uml:Comment" xmi:id="_UlgcYNLREfGpL6rgBrMfMA"/>
   <packageImport xmi:type="uml:PackageImport" xmi:id="_8ovsMMvIEfG1r4OX0zZhng">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
@@ -186,7 +185,7 @@
     <node xmi:type="uml:CreateObjectAction" xmi:id="__1oP0NLXEfG8QYj2M5FvBg" name="Load request and validate required details" incoming="_Pm37ANLYEfG8QYj2M5FvBg _vxJqINLYEfG8QYj2M5FvBg" outgoing="_bkN2wNLYEfG8QYj2M5FvBg" inPartition="___JR0NLPEfGpL6rgBrMfMA"/>
     <node xmi:type="uml:DecisionNode" xmi:id="_UMyWMNLYEfG8QYj2M5FvBg" name="Details Complete?" incoming="_bkN2wNLYEfG8QYj2M5FvBg" outgoing="_loxr8NLYEfG8QYj2M5FvBg _7jTpkNLYEfG8QYj2M5FvBg" inPartition="___JR0NLPEfGpL6rgBrMfMA"/>
     <node xmi:type="uml:CreateObjectAction" xmi:id="_dxiC4NLYEfG8QYj2M5FvBg" name="Correct missing details and resubmit" incoming="_loxr8NLYEfG8QYj2M5FvBg" outgoing="_sYFckNLYEfG8QYj2M5FvBg" inPartition="_1QvOYNLPEfGpL6rgBrMfMA"/>
-    <node xmi:type="uml:CentralBufferNode" xmi:id="_n9FQ4NLYEfG8QYj2M5FvBg" name="Update request details" incoming="_sYFckNLYEfG8QYj2M5FvBg" outgoing="_vxJqINLYEfG8QYj2M5FvBg">
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_n9FQ4NLYEfG8QYj2M5FvBg" name="Updated request details" incoming="_sYFckNLYEfG8QYj2M5FvBg" outgoing="_vxJqINLYEfG8QYj2M5FvBg">
       <upperBound xmi:type="uml:LiteralInteger" xmi:id="_n9FQ4dLYEfG8QYj2M5FvBg" value="1"/>
     </node>
     <node xmi:type="uml:CreateObjectAction" xmi:id="_0voWUNLYEfG8QYj2M5FvBg" name="Create draft contractor work order" incoming="_7jTpkNLYEfG8QYj2M5FvBg" outgoing="_LaeWkNLZEfG8QYj2M5FvBg" inPartition="___JR0NLPEfGpL6rgBrMfMA"/>
@@ -233,5 +232,6 @@
   <packagedElement xmi:type="uml:Interaction" xmi:id="_8f010NLQEfGpL6rgBrMfMA" name="Interaction16">
     <fragment xmi:type="uml:InteractionUse" xmi:id="_TYX64NLREfGpL6rgBrMfMA" name="InteractionUse1"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_GuKcoNLSEfG8QYj2M5FvBg" name="Interface19"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_vDX98Nx3EfGTY8sjQCI-TQ" name="Component18"/>
+  <packagedElement xmi:type="uml:Package" xmi:id="_v8XbcNx3EfGTY8sjQCI-TQ" name="Package19"/>
 </uml:Model>
