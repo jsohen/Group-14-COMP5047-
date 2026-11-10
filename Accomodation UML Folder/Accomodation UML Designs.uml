@@ -234,20 +234,84 @@
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_bNPUcNyMEfGTY8sjQCI-TQ" name="Accomodation Office Subsystem">
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_xpZjANyNEfGTY8sjQCI-TQ" name="IAOPortalAPI"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_IQAKMNyTEfGnhIOpEo1kRQ" name="IBillingManagement"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_Hb9eINyTEfGnhIOpEo1kRQ" name="ITenancyManagement"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_UVFFoNyTEfGnhIOpEo1kRQ" name="IWorkOrderManagement"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_XWMtQNyTEfGnhIOpEo1kRQ" name="IMaintenanceMangmnt"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_IC9MsNyTEfGnhIOpEo1kRQ" name="IReportingManagement"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_aBnxsNyTEfGnhIOpEo1kRQ" name="IComplianceManagement"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_cT4vQNyTEfGnhIOpEo1kRQ" name="IRecruitmentManagement"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_HrUv0NyTEfGnhIOpEo1kRQ" name="IAdmissionsManagaement"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_H17dUNyTEfGnhIOpEo1kRQ" name="IInventoryManagement"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_9zGbkNyUEfGnhIOpEo1kRQ" name="ITenancyRecords"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_-Tz78NyUEfGnhIOpEo1kRQ" name="ITenancyRecords"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_ARoTgNyVEfGnhIOpEo1kRQ" name="IRoomInventory"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="__yI7INyUEfGnhIOpEo1kRQ" name="IRoomInventory"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_-FGxkNyUEfGnhIOpEo1kRQ" name="ISLAMetric"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_AGVpgNyVEfGnhIOpEo1kRQ" name="IWorkOrderRequest"/>
     <packagedElement xmi:type="uml:Component" xmi:id="_hFpSQNyMEfGTY8sjQCI-TQ" name="AOSWebPortal">
       <packagedElement xmi:type="uml:Usage" xmi:id="_9UxlANyNEfGTY8sjQCI-TQ" client="_hFpSQNyMEfGTY8sjQCI-TQ" supplier="_xpZjANyNEfGTY8sjQCI-TQ"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Component" xmi:id="_k4stINyMEfGTY8sjQCI-TQ" name="AOSAPIGateway">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_5c-NANyNEfGTY8sjQCI-TQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_xpZjANyNEfGTY8sjQCI-TQ" contract="_xpZjANyNEfGTY8sjQCI-TQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_AqU80NyUEfGnhIOpEo1kRQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_IQAKMNyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_K1TjENyUEfGnhIOpEo1kRQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_Hb9eINyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_LPMCsNyUEfGnhIOpEo1kRQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_HrUv0NyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_LspawNyUEfGnhIOpEo1kRQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_H17dUNyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_MHe8oNyUEfGnhIOpEo1kRQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_IC9MsNyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_MhVnENyUEfGnhIOpEo1kRQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_UVFFoNyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_R5gloNyUEfGnhIOpEo1kRQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_XWMtQNyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_STvDgNyUEfGnhIOpEo1kRQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_aBnxsNyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_StlG4NyUEfGnhIOpEo1kRQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_cT4vQNyTEfGnhIOpEo1kRQ"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_DCBRINyNEfGTY8sjQCI-TQ" name="BillingDepositService"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_MMKQANyOEfGTY8sjQCI-TQ" name="TenancyConductService"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_MYVq0NyOEfGTY8sjQCI-TQ" name="AdmissionsAllocationService"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_MhrNANyOEfGTY8sjQCI-TQ" name="RoomInventoryPricingService"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_MtbxENyOEfGTY8sjQCI-TQ" name="ReportingAnalyticsService"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_M9vd8NyOEfGTY8sjQCI-TQ" name="WordOrderService"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_UPt2wNyOEfGTY8sjQCI-TQ" name="EstateMaintenanceService"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_ZPpUcNyOEfGTY8sjQCI-TQ" name="ComplianceService"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_ff1gINyOEfGTY8sjQCI-TQ" name="WardenRecruitmenService"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_DCBRINyNEfGTY8sjQCI-TQ" name="BillingDepositService">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="__zPj0NyTEfGnhIOpEo1kRQ" client="_DCBRINyNEfGTY8sjQCI-TQ" supplier="_IQAKMNyTEfGnhIOpEo1kRQ" contract="_IQAKMNyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_nuTcwNyWEfGnhIOpEo1kRQ" client="_DCBRINyNEfGTY8sjQCI-TQ" supplier="_9zGbkNyUEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_N7dCYNyZEfGnhIOpEo1kRQ" client="_DCBRINyNEfGTY8sjQCI-TQ" supplier="__8HWgNyUEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_eafnsNyZEfGnhIOpEo1kRQ" client="_DCBRINyNEfGTY8sjQCI-TQ" supplier="_972u8NyUEfGnhIOpEo1kRQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_MMKQANyOEfGTY8sjQCI-TQ" name="TenancyConductService">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_FtAMgNyUEfGnhIOpEo1kRQ" client="_MMKQANyOEfGTY8sjQCI-TQ" supplier="_Hb9eINyTEfGnhIOpEo1kRQ" contract="_Hb9eINyTEfGnhIOpEo1kRQ"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_nC-AwNyWEfGnhIOpEo1kRQ" client="_MMKQANyOEfGTY8sjQCI-TQ" supplier="_9zGbkNyUEfGnhIOpEo1kRQ" contract="_9zGbkNyUEfGnhIOpEo1kRQ"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_zRCgINyWEfGnhIOpEo1kRQ" client="_MMKQANyOEfGTY8sjQCI-TQ" supplier="_-Tz78NyUEfGnhIOpEo1kRQ" contract="_-Tz78NyUEfGnhIOpEo1kRQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_MYVq0NyOEfGTY8sjQCI-TQ" name="AdmissionsAllocationService">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_GEzogNyUEfGnhIOpEo1kRQ" client="_MYVq0NyOEfGTY8sjQCI-TQ" supplier="_HrUv0NyTEfGnhIOpEo1kRQ" contract="_HrUv0NyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_z3ifcNyWEfGnhIOpEo1kRQ" client="_MYVq0NyOEfGTY8sjQCI-TQ" supplier="_-Tz78NyUEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_DRg6INyXEfGnhIOpEo1kRQ" client="_MYVq0NyOEfGTY8sjQCI-TQ" supplier="_ARoTgNyVEfGnhIOpEo1kRQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_MhrNANyOEfGTY8sjQCI-TQ" name="RoomInventoryPricingService">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_GcTigNyUEfGnhIOpEo1kRQ" client="_MhrNANyOEfGTY8sjQCI-TQ" supplier="_H17dUNyTEfGnhIOpEo1kRQ" contract="_H17dUNyTEfGnhIOpEo1kRQ"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_BwdXENyXEfGnhIOpEo1kRQ" client="_MhrNANyOEfGTY8sjQCI-TQ" supplier="_ARoTgNyVEfGnhIOpEo1kRQ" contract="_ARoTgNyVEfGnhIOpEo1kRQ"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_PO1nwNyXEfGnhIOpEo1kRQ" client="_MhrNANyOEfGTY8sjQCI-TQ" supplier="__yI7INyUEfGnhIOpEo1kRQ" contract="__yI7INyUEfGnhIOpEo1kRQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_MtbxENyOEfGTY8sjQCI-TQ" name="ReportingAnalyticsService">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_GwC94NyUEfGnhIOpEo1kRQ" client="_MtbxENyOEfGTY8sjQCI-TQ" supplier="_IC9MsNyTEfGnhIOpEo1kRQ" contract="_IC9MsNyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_QNYToNyXEfGnhIOpEo1kRQ" client="_MtbxENyOEfGTY8sjQCI-TQ" supplier="__yI7INyUEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_etu-sNyXEfGnhIOpEo1kRQ" client="_MtbxENyOEfGTY8sjQCI-TQ" supplier="_-FGxkNyUEfGnhIOpEo1kRQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_M9vd8NyOEfGTY8sjQCI-TQ" name="WorkOrderService">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_HGlOkNyUEfGnhIOpEo1kRQ" client="_M9vd8NyOEfGTY8sjQCI-TQ" supplier="_UVFFoNyTEfGnhIOpEo1kRQ" contract="_UVFFoNyTEfGnhIOpEo1kRQ"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_eTxmkNyXEfGnhIOpEo1kRQ" client="_M9vd8NyOEfGTY8sjQCI-TQ" supplier="_-FGxkNyUEfGnhIOpEo1kRQ" contract="_-FGxkNyUEfGnhIOpEo1kRQ"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_1qvtANyXEfGnhIOpEo1kRQ" client="_M9vd8NyOEfGTY8sjQCI-TQ" supplier="_AGVpgNyVEfGnhIOpEo1kRQ" contract="_AGVpgNyVEfGnhIOpEo1kRQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_UPt2wNyOEfGTY8sjQCI-TQ" name="EstateMaintenanceService">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Hg5zENyUEfGnhIOpEo1kRQ" client="_UPt2wNyOEfGTY8sjQCI-TQ" supplier="_XWMtQNyTEfGnhIOpEo1kRQ" contract="_XWMtQNyTEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_3a-UgNyXEfGnhIOpEo1kRQ" client="_UPt2wNyOEfGTY8sjQCI-TQ" supplier="_AGVpgNyVEfGnhIOpEo1kRQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_ZPpUcNyOEfGTY8sjQCI-TQ" name="ComplianceService">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_H6eJoNyUEfGnhIOpEo1kRQ" client="_ZPpUcNyOEfGTY8sjQCI-TQ" supplier="_aBnxsNyTEfGnhIOpEo1kRQ" contract="_aBnxsNyTEfGnhIOpEo1kRQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_ff1gINyOEfGTY8sjQCI-TQ" name="WardenRecruitmenService">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_IVX88NyUEfGnhIOpEo1kRQ" client="_ff1gINyOEfGTY8sjQCI-TQ" supplier="_cT4vQNyTEfGnhIOpEo1kRQ" contract="_cT4vQNyTEfGnhIOpEo1kRQ"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_972u8NyUEfGnhIOpEo1kRQ" name="IDepositProtection"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="__8HWgNyUEfGnhIOpEo1kRQ" name="IEnterpriseFinance"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_yLDdkNyYEfGnhIOpEo1kRQ" name="UniversityFinanceSystem (External System)">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_JLiWoNyZEfGnhIOpEo1kRQ" client="_yLDdkNyYEfGnhIOpEo1kRQ" supplier="__8HWgNyUEfGnhIOpEo1kRQ" contract="__8HWgNyUEfGnhIOpEo1kRQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_UA8Z8NyZEfGnhIOpEo1kRQ" name="DepositProtectionScheme (External System)">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_dqJv4NyZEfGnhIOpEo1kRQ" client="_UA8Z8NyZEfGnhIOpEo1kRQ" supplier="_972u8NyUEfGnhIOpEo1kRQ" contract="_972u8NyUEfGnhIOpEo1kRQ"/>
   </packagedElement>
 </uml:Model>
