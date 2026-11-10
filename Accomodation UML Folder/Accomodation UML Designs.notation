@@ -2495,7 +2495,7 @@
     </children>
     <children xmi:type="notation:Shape" xmi:id="_pBRqENyiEfGnhIOpEo1kRQ" type="Interface_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_pBRqEtyiEfGnhIOpEo1kRQ" type="Interface_NameLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_pBRqE9yiEfGnhIOpEo1kRQ" x="-60" y="40"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_pBRqE9yiEfGnhIOpEo1kRQ" x="-100"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_pBRqFNyiEfGnhIOpEo1kRQ" type="Interface_FloatingNameLabel">
         <layoutConstraint xmi:type="notation:Location" xmi:id="_pBRqFdyiEfGnhIOpEo1kRQ" y="15"/>
@@ -2505,7 +2505,7 @@
     </children>
     <children xmi:type="notation:Shape" xmi:id="_pRYioNyiEfGnhIOpEo1kRQ" type="Interface_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_pRZJsNyiEfGnhIOpEo1kRQ" type="Interface_NameLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_pRZJsdyiEfGnhIOpEo1kRQ" x="-80" y="40"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_pRZJsdyiEfGnhIOpEo1kRQ" x="-100"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_pRZJstyiEfGnhIOpEo1kRQ" type="Interface_FloatingNameLabel">
         <layoutConstraint xmi:type="notation:Location" xmi:id="_pRZJs9yiEfGnhIOpEo1kRQ" y="15"/>
@@ -3335,7 +3335,7 @@
         <layoutConstraint xmi:type="notation:Location" xmi:id="_fXFnQdyjEfGnhIOpEo1kRQ" y="60"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_fXFnQtyjEfGnhIOpEo1kRQ" type="Usage_StereotypeLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_fXFnQ9yjEfGnhIOpEo1kRQ" x="53" y="-13"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_fXFnQ9yjEfGnhIOpEo1kRQ" x="-87" y="-13"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_fXFAMdyjEfGnhIOpEo1kRQ"/>
       <element xmi:type="uml:Usage" href="Accomodation%20UML%20Designs.uml#_fW29wNyjEfGnhIOpEo1kRQ"/>
@@ -3361,7 +3361,7 @@
         <layoutConstraint xmi:type="notation:Location" xmi:id="_ovEqUdyjEfGnhIOpEo1kRQ" y="60"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_ovEqUtyjEfGnhIOpEo1kRQ" type="Usage_StereotypeLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_ovEqU9yjEfGnhIOpEo1kRQ" x="-67" y="-13"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_ovEqU9yjEfGnhIOpEo1kRQ" x="-87" y="-13"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_ovDcMdyjEfGnhIOpEo1kRQ"/>
       <element xmi:type="uml:Usage" href="Accomodation%20UML%20Designs.uml#_ouyWcNyjEfGnhIOpEo1kRQ"/>
