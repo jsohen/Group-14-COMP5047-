@@ -232,6 +232,22 @@
   <packagedElement xmi:type="uml:Interaction" xmi:id="_8f010NLQEfGpL6rgBrMfMA" name="Interaction16">
     <fragment xmi:type="uml:InteractionUse" xmi:id="_TYX64NLREfGpL6rgBrMfMA" name="InteractionUse1"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Component" xmi:id="_vDX98Nx3EfGTY8sjQCI-TQ" name="Component18"/>
-  <packagedElement xmi:type="uml:Package" xmi:id="_v8XbcNx3EfGTY8sjQCI-TQ" name="Package19"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_bNPUcNyMEfGTY8sjQCI-TQ" name="Accomodation Office Subsystem">
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_xpZjANyNEfGTY8sjQCI-TQ" name="IAOPortalAPI"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_hFpSQNyMEfGTY8sjQCI-TQ" name="AOSWebPortal">
+      <packagedElement xmi:type="uml:Usage" xmi:id="_9UxlANyNEfGTY8sjQCI-TQ" client="_hFpSQNyMEfGTY8sjQCI-TQ" supplier="_xpZjANyNEfGTY8sjQCI-TQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_k4stINyMEfGTY8sjQCI-TQ" name="AOSAPIGateway">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_5c-NANyNEfGTY8sjQCI-TQ" client="_k4stINyMEfGTY8sjQCI-TQ" supplier="_xpZjANyNEfGTY8sjQCI-TQ" contract="_xpZjANyNEfGTY8sjQCI-TQ"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_DCBRINyNEfGTY8sjQCI-TQ" name="BillingDepositService"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_MMKQANyOEfGTY8sjQCI-TQ" name="TenancyConductService"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_MYVq0NyOEfGTY8sjQCI-TQ" name="AdmissionsAllocationService"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_MhrNANyOEfGTY8sjQCI-TQ" name="RoomInventoryPricingService"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_MtbxENyOEfGTY8sjQCI-TQ" name="ReportingAnalyticsService"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_M9vd8NyOEfGTY8sjQCI-TQ" name="WordOrderService"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_UPt2wNyOEfGTY8sjQCI-TQ" name="EstateMaintenanceService"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_ZPpUcNyOEfGTY8sjQCI-TQ" name="ComplianceService"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_ff1gINyOEfGTY8sjQCI-TQ" name="WardenRecruitmenService"/>
+  </packagedElement>
 </uml:Model>
