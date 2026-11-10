@@ -246,7 +246,6 @@
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_9zGbkNyUEfGnhIOpEo1kRQ" name="ITenancyRecords"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_ARoTgNyVEfGnhIOpEo1kRQ" name="IRoomInventory"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_-FGxkNyUEfGnhIOpEo1kRQ" name="ISLAMetric"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_AGVpgNyVEfGnhIOpEo1kRQ" name="IWorkOrderRequest"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_Vu6I4NyfEfGnhIOpEo1kRQ" name="IStudentAccount"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_xVDTkNyhEfGnhIOpEo1kRQ" name="ITenancyContract"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_a3wKoNyiEfGnhIOpEo1kRQ" name="IApplicationIntake"/>
@@ -304,7 +303,6 @@
     <packagedElement xmi:type="uml:Component" xmi:id="_M9vd8NyOEfGTY8sjQCI-TQ" name="WorkOrderService">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_HGlOkNyUEfGnhIOpEo1kRQ" client="_M9vd8NyOEfGTY8sjQCI-TQ" supplier="_UVFFoNyTEfGnhIOpEo1kRQ" contract="_UVFFoNyTEfGnhIOpEo1kRQ"/>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_eTxmkNyXEfGnhIOpEo1kRQ" client="_M9vd8NyOEfGTY8sjQCI-TQ" supplier="_-FGxkNyUEfGnhIOpEo1kRQ" contract="_-FGxkNyUEfGnhIOpEo1kRQ"/>
-      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_1qvtANyXEfGnhIOpEo1kRQ" client="_M9vd8NyOEfGTY8sjQCI-TQ" supplier="_AGVpgNyVEfGnhIOpEo1kRQ" contract="_AGVpgNyVEfGnhIOpEo1kRQ"/>
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_g1t2gNylEfGnhIOpEo1kRQ" client="_M9vd8NyOEfGTY8sjQCI-TQ" supplier="_Xb5ncNylEfGnhIOpEo1kRQ" contract="_Xb5ncNylEfGnhIOpEo1kRQ"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_qktEUNylEfGnhIOpEo1kRQ" client="_M9vd8NyOEfGTY8sjQCI-TQ" supplier="_jT1ewNylEfGnhIOpEo1kRQ"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_2cOr8NylEfGnhIOpEo1kRQ" client="_M9vd8NyOEfGTY8sjQCI-TQ" supplier="_upz4gNylEfGnhIOpEo1kRQ"/>
@@ -312,10 +310,10 @@
     </packagedElement>
     <packagedElement xmi:type="uml:Component" xmi:id="_UPt2wNyOEfGTY8sjQCI-TQ" name="EstateMaintenanceService">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Hg5zENyUEfGnhIOpEo1kRQ" client="_UPt2wNyOEfGTY8sjQCI-TQ" supplier="_XWMtQNyTEfGnhIOpEo1kRQ" contract="_XWMtQNyTEfGnhIOpEo1kRQ"/>
-      <packagedElement xmi:type="uml:Usage" xmi:id="_3a-UgNyXEfGnhIOpEo1kRQ" client="_UPt2wNyOEfGTY8sjQCI-TQ" supplier="_AGVpgNyVEfGnhIOpEo1kRQ"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_Qb7vMNymEfGnhIOpEo1kRQ" client="_UPt2wNyOEfGTY8sjQCI-TQ" supplier="_7RSoUNyjEfGnhIOpEo1kRQ"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_azMd8NymEfGnhIOpEo1kRQ" client="_UPt2wNyOEfGTY8sjQCI-TQ" supplier="_6e2z4NylEfGnhIOpEo1kRQ"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_quBi8NymEfGnhIOpEo1kRQ" client="_UPt2wNyOEfGTY8sjQCI-TQ" supplier="_6LkEcNylEfGnhIOpEo1kRQ"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_qL9QUNypEfG6GcBrfrD5TQ" client="_UPt2wNyOEfGTY8sjQCI-TQ" supplier="_Xb5ncNylEfGnhIOpEo1kRQ"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Component" xmi:id="_ZPpUcNyOEfGTY8sjQCI-TQ" name="ComplianceService">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_H6eJoNyUEfGnhIOpEo1kRQ" client="_ZPpUcNyOEfGTY8sjQCI-TQ" supplier="_aBnxsNyTEfGnhIOpEo1kRQ" contract="_aBnxsNyTEfGnhIOpEo1kRQ"/>
@@ -342,11 +340,21 @@
   <packagedElement xmi:type="uml:Interface" xmi:id="_WsuG4NydEfGnhIOpEo1kRQ" name="IAuthentication"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_W2SSkNydEfGnhIOpEo1kRQ" name="IAuditLog"/>
   <packagedElement xmi:type="uml:Package" xmi:id="_7ovtwNydEfGnhIOpEo1kRQ" name="">
-    <packagedElement xmi:type="uml:Component" xmi:id="_Ap4sYNyeEfGnhIOpEo1kRQ" name="External Third Party Systems"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_fI3FYNygEfGnhIOpEo1kRQ" name="Student Subsystem"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_e0-gENygEfGnhIOpEo1kRQ" name="Warden Subsystem"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_Tx-6cNylEfGnhIOpEo1kRQ" name="Platform Operator Subsystem"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_Xv0-INynEfGnhIOpEo1kRQ" name="Common Cloud Serviced"/>
+    <ownedComment xmi:type="uml:Comment" xmi:id="_zxcZUNyoEfG6GcBrfrD5TQ">
+      <body>External Third Party Systems</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="_4GPPUNyoEfG6GcBrfrD5TQ">
+      <body>Student Subsystem</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="_7e07wNyoEfG6GcBrfrD5TQ">
+      <body>Warden Subsystem</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="__YG6cNyoEfG6GcBrfrD5TQ">
+      <body>Platform Operator Subsystem</body>
+    </ownedComment>
+    <ownedComment xmi:type="uml:Comment" xmi:id="_Cj_AkNypEfG6GcBrfrD5TQ">
+      <body>Common Cloud Services</body>
+    </ownedComment>
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_c7jyQNyeEfGnhIOpEo1kRQ" name="StudentPaymentService">
     <packagedElement xmi:type="uml:Usage" xmi:id="_tHZ5UNyfEfGnhIOpEo1kRQ" client="_c7jyQNyeEfGnhIOpEo1kRQ" supplier="_Vu6I4NyfEfGnhIOpEo1kRQ"/>
@@ -388,7 +396,7 @@
   <packagedElement xmi:type="uml:Component" xmi:id="_saDR0NykEfGnhIOpEo1kRQ" name="EventBus (Message Broker)">
     <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_2AB4INylEfGnhIOpEo1kRQ" client="_saDR0NykEfGnhIOpEo1kRQ" supplier="_upz4gNylEfGnhIOpEo1kRQ" contract="_upz4gNylEfGnhIOpEo1kRQ"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_jT1ewNylEfGnhIOpEo1kRQ" name="ContractorIntegration"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_jT1ewNylEfGnhIOpEo1kRQ" name="IContractorIntegration"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_upz4gNylEfGnhIOpEo1kRQ" name="IMessageQueue"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_6LkEcNylEfGnhIOpEo1kRQ" name="INotification"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_6e2z4NylEfGnhIOpEo1kRQ" name="IModelInference"/>
