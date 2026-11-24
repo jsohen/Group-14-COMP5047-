@@ -343,7 +343,7 @@
         <ownedParameter xmi:type="uml:Parameter" xmi:id="_px_3UOdhEfGmEPVcUKMklA" name="workOrderId">
           <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
         </ownedParameter>
-        <ownedParameter xmi:type="uml:Parameter" xmi:id="_OdSTgOdiEfGmEPVcUKMklA" name="" type="_Wb-nMOdIEfGmEPVcUKMklA" direction="return"/>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_7puIMOegEfGmEPVcUKMklA" name="" type="_54_5oOdtEfGmEPVcUKMklA" direction="return"/>
       </ownedOperation>
     </nestedClassifier>
     <packagedElement xmi:type="uml:Component" xmi:id="_hFpSQNyMEfGTY8sjQCI-TQ" name="AOSWebPortal">
@@ -653,8 +653,8 @@
       <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
       <defaultValue xmi:type="uml:LiteralInteger" xmi:id="_IMmmUOdnEfGmEPVcUKMklA" name="" value="30"/>
     </ownedAttribute>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_OerM4OddEfGmEPVcUKMklA" name="&lt;&lt;use>>" client="_OJnS8OdJEfGmEPVcUKMklA" supplier="_jT1ewNylEfGnhIOpEo1kRQ" contract="_jT1ewNylEfGnhIOpEo1kRQ"/>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Z04QIOddEfGmEPVcUKMklA" name="&lt;&lt;use>>" client="_OJnS8OdJEfGmEPVcUKMklA" supplier="_upz4gNylEfGnhIOpEo1kRQ" contract="_upz4gNylEfGnhIOpEo1kRQ"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_OerM4OddEfGmEPVcUKMklA" name="&lt;&lt;use>>" client="_OJnS8OdJEfGmEPVcUKMklA" supplier="_upz4gNylEfGnhIOpEo1kRQ" contract="_upz4gNylEfGnhIOpEo1kRQ"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Z04QIOddEfGmEPVcUKMklA" name="&lt;&lt;use>>" client="_OJnS8OdJEfGmEPVcUKMklA" supplier="_jT1ewNylEfGnhIOpEo1kRQ" contract="_jT1ewNylEfGnhIOpEo1kRQ"/>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_QDIesOdcEfGmEPVcUKMklA" name="dispatch">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_H-K9MOdxEfGmEPVcUKMklA" name="order" type="_PCx9UOdOEfGmEPVcUKMklA"/>
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_Jdzj8OdxEfGmEPVcUKMklA" name="" type="_3dUr8OduEfGmEPVcUKMklA" direction="return"/>
@@ -684,7 +684,7 @@
       <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
       <defaultValue xmi:type="uml:LiteralInteger" xmi:id="_lYoiAOdvEfGmEPVcUKMklA" name="" value="15"/>
     </ownedAttribute>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_cqi1sOddEfGmEPVcUKMklA" name="&lt;&lt;use>>" client="_J1tQ8OdNEfGmEPVcUKMklA" supplier="_upz4gNylEfGnhIOpEo1kRQ" contract="_upz4gNylEfGnhIOpEo1kRQ"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_cqi1sOddEfGmEPVcUKMklA" name="&lt;&lt;use>>" client="_J1tQ8OdNEfGmEPVcUKMklA" supplier="_jT1ewNylEfGnhIOpEo1kRQ" contract="_jT1ewNylEfGnhIOpEo1kRQ"/>
     <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_fZquYOddEfGmEPVcUKMklA" name="&lt;&lt;use>>" client="_J1tQ8OdNEfGmEPVcUKMklA" supplier="_6LkEcNylEfGnhIOpEo1kRQ" contract="_6LkEcNylEfGnhIOpEo1kRQ"/>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_6QVEQOdcEfGmEPVcUKMklA" name="monitorActiveOrders"/>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_6c-ZIOdcEfGmEPVcUKMklA" name="calculateCompliance">
@@ -698,7 +698,7 @@
       </ownedParameter>
     </ownedOperation>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_7Ay34OdcEfGmEPVcUKMklA" name="raiseAlert">
-      <ownedParameter xmi:type="uml:Parameter" xmi:id="_xrHVYOdxEfGmEPVcUKMklA" name="order:" type="_PCx9UOdOEfGmEPVcUKMklA"/>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_LAYwMOehEfGmEPVcUKMklA" name="order" type="_PCx9UOdOEfGmEPVcUKMklA"/>
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_zJv2kOdxEfGmEPVcUKMklA" name="subject">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
       </ownedParameter>
@@ -718,10 +718,6 @@
     <ownedAttribute xmi:type="uml:Property" xmi:id="_O8CqQuedEfGmEPVcUKMklA" name="orders" type="_PCx9UOdOEfGmEPVcUKMklA" aggregation="composite" association="_O7_m8OedEfGmEPVcUKMklA">
       <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_V8kGsOedEfGmEPVcUKMklA" name="LiteralInteger1"/>
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_V8kGseedEfGmEPVcUKMklA" name="LiteralUnlimitedNatural1" value="*"/>
-    </ownedAttribute>
-    <ownedAttribute xmi:type="uml:Property" xmi:id="_OC6_AuefEfGmEPVcUKMklA" name="dispatchcommand" type="_V080sOdOEfGmEPVcUKMklA" aggregation="composite" association="_OC3UoOefEfGmEPVcUKMklA">
-      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_OC9bQOefEfGmEPVcUKMklA"/>
-      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_OC9bQeefEfGmEPVcUKMklA" value="1"/>
     </ownedAttribute>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_l_8nYOd0EfGmEPVcUKMklA" name="save">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_sll-UOd3EfGmEPVcUKMklA" name="order" type="_PCx9UOdOEfGmEPVcUKMklA"/>
@@ -822,6 +818,14 @@
       <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_j4RhsOefEfGmEPVcUKMklA" name="LiteralInteger1"/>
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_j4RhseefEfGmEPVcUKMklA" name="LiteralUnlimitedNatural1" value="*"/>
     </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_s3V5A-egEfGmEPVcUKMklA" name="assignedContractor" type="_c2I_gOdOEfGmEPVcUKMklA" association="_s3V5AOegEfGmEPVcUKMklA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_s3V5BOegEfGmEPVcUKMklA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_s3V5BeegEfGmEPVcUKMklA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_OC6_AuefEfGmEPVcUKMklA" name="dispatchcommand" type="_V080sOdOEfGmEPVcUKMklA" aggregation="composite" association="_OC3UoOefEfGmEPVcUKMklA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_OC9bQOefEfGmEPVcUKMklA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_OC9bQeefEfGmEPVcUKMklA" value="1"/>
+    </ownedAttribute>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_2WiQ8OeYEfGmEPVcUKMklA" name="validateDetails">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_50ovgOeYEfGmEPVcUKMklA" name="" direction="return">
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
@@ -874,7 +878,7 @@
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_eoQZYOd6EfGmEPVcUKMklA" name="" type="_4Gwx4OdrEfGmEPVcUKMklA" direction="return"/>
     </ownedOperation>
   </packagedElement>
-  <packagedElement xmi:type="uml:Class" xmi:id="_RjgNoOdOEfGmEPVcUKMklA" name="EmergancyWorkOrder">
+  <packagedElement xmi:type="uml:Class" xmi:id="_RjgNoOdOEfGmEPVcUKMklA" name="EmergencyWorkOrder">
     <generalization xmi:type="uml:Generalization" xmi:id="_DkVgQOefEfGmEPVcUKMklA" general="_PCx9UOdOEfGmEPVcUKMklA"/>
     <ownedAttribute xmi:type="uml:Property" xmi:id="_kF_0cOd6EfGmEPVcUKMklA" name="callOutReason" visibility="private">
       <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
@@ -1029,8 +1033,8 @@
       <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Real"/>
     </ownedAttribute>
     <ownedAttribute xmi:type="uml:Property" xmi:id="_o5EiEuefEfGmEPVcUKMklA" name="summarisedOrders" type="_PCx9UOdOEfGmEPVcUKMklA" aggregation="shared" association="_o4-bcOefEfGmEPVcUKMklA">
-      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_o5HlYOefEfGmEPVcUKMklA"/>
-      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_o5HlYeefEfGmEPVcUKMklA" value="1"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_FVN9IOehEfGmEPVcUKMklA" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_FVN9IeehEfGmEPVcUKMklA" name="LiteralUnlimitedNatural1" value="*"/>
     </ownedAttribute>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_-8kdMOeZEfGmEPVcUKMklA" name="SLASummary">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_ACwCIOeaEfGmEPVcUKMklA" name="hallId">
@@ -1126,7 +1130,7 @@
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OC6_AOefEfGmEPVcUKMklA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_OC6_AeefEfGmEPVcUKMklA" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_OC9bQuefEfGmEPVcUKMklA" name="workorderrepository" type="_M6lXMOdNEfGmEPVcUKMklA" association="_OC3UoOefEfGmEPVcUKMklA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_OC9bQuefEfGmEPVcUKMklA" name="workorderrepository" type="_PCx9UOdOEfGmEPVcUKMklA" association="_OC3UoOefEfGmEPVcUKMklA"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Association" xmi:id="_OrFyQOefEfGmEPVcUKMklA" memberEnd="_OrJcoeefEfGmEPVcUKMklA _OrL44uefEfGmEPVcUKMklA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OrI1kOefEfGmEPVcUKMklA" source="org.eclipse.papyrus">
@@ -1145,6 +1149,15 @@
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_o5EiEeefEfGmEPVcUKMklA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_o5HlYuefEfGmEPVcUKMklA" name="summary" type="_0usJAOdOEfGmEPVcUKMklA" association="_o4-bcOefEfGmEPVcUKMklA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_s3V5AOegEfGmEPVcUKMklA" memberEnd="_s3V5A-egEfGmEPVcUKMklA _s3V5BuegEfGmEPVcUKMklA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_s3V5AeegEfGmEPVcUKMklA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_s3V5AuegEfGmEPVcUKMklA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_s3V5BuegEfGmEPVcUKMklA" name="workorder" type="_PCx9UOdOEfGmEPVcUKMklA" association="_s3V5AOegEfGmEPVcUKMklA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_zVUpEOegEfGmEPVcUKMklA" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_zVavsOegEfGmEPVcUKMklA" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedEnd>
   </packagedElement>
   <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_fYVLQOdVEfGmEPVcUKMklA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_fYZcsOdVEfGmEPVcUKMklA" source="http://www.eclipse.org/uml2/2.0.0/UML">
