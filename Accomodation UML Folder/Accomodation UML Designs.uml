@@ -1130,7 +1130,7 @@
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OC6_AOefEfGmEPVcUKMklA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_OC6_AeefEfGmEPVcUKMklA" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_OC9bQuefEfGmEPVcUKMklA" name="workorderrepository" type="_PCx9UOdOEfGmEPVcUKMklA" association="_OC3UoOefEfGmEPVcUKMklA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_OC9bQuefEfGmEPVcUKMklA" name="workOrder" type="_PCx9UOdOEfGmEPVcUKMklA" association="_OC3UoOefEfGmEPVcUKMklA"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Association" xmi:id="_OrFyQOefEfGmEPVcUKMklA" memberEnd="_OrJcoeefEfGmEPVcUKMklA _OrL44uefEfGmEPVcUKMklA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OrI1kOefEfGmEPVcUKMklA" source="org.eclipse.papyrus">
@@ -1148,7 +1148,10 @@
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_o5EiEOefEfGmEPVcUKMklA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_o5EiEeefEfGmEPVcUKMklA" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_o5HlYuefEfGmEPVcUKMklA" name="summary" type="_0usJAOdOEfGmEPVcUKMklA" association="_o4-bcOefEfGmEPVcUKMklA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_o5HlYuefEfGmEPVcUKMklA" name="summary" type="_0usJAOdOEfGmEPVcUKMklA" association="_o4-bcOefEfGmEPVcUKMklA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1V91sOehEfGmEPVcUKMklA" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_1WNGQOehEfGmEPVcUKMklA" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedEnd>
   </packagedElement>
   <packagedElement xmi:type="uml:Association" xmi:id="_s3V5AOegEfGmEPVcUKMklA" memberEnd="_s3V5A-egEfGmEPVcUKMklA _s3V5BuegEfGmEPVcUKMklA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_s3V5AeegEfGmEPVcUKMklA" source="org.eclipse.papyrus">

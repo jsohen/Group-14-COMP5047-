@@ -1557,7 +1557,7 @@
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_ODTZhOefEfGmEPVcUKMklA" type="Association_TargetRoleLabel">
         <styles xmi:type="notation:BooleanValueStyle" xmi:id="_Tk6A4OefEfGmEPVcUKMklA" name="IS_UPDATED_POSITION" booleanValue="true"/>
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_ODTZheefEfGmEPVcUKMklA" x="99" y="-13"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_ODTZheefEfGmEPVcUKMklA" x="63" y="-13"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_ODTZhuefEfGmEPVcUKMklA" type="Association_SourceRoleLabel">
         <styles xmi:type="notation:BooleanValueStyle" xmi:id="_TlJ4gOefEfGmEPVcUKMklA" name="IS_UPDATED_POSITION" booleanValue="true"/>
