@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_48ayYOOYEfGYtJHM3BT1bw" name="COMP5047CLASSDIAGRAM">
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_48ayYOOYEfGYtJHM3BT1bw" name="COMP5047CLASSDIAGRAM" visibility="public">
   <packageImport xmi:type="uml:PackageImport" xmi:id="_5DGpMOOYEfGYtJHM3BT1bw">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
@@ -317,4 +317,204 @@
     </ownedComment>
   </packagedElement>
   <packagedElement xmi:type="uml:Actor" xmi:id="_otpPwO0yEfG6qbNRNXNLBQ" name="Actor44"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_Ikgd8O3TEfGkM6NakcmjjA" name="ParcelManagementService">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_VK6IUO3UEfGkM6NakcmjjA" name="repository" visibility="private" type="_J6D7oO3TEfGkM6NakcmjjA"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_tjdyIO3VEfGkM6NakcmjjA" name="ocrProcessor" visibility="private" type="_MWrvEO3TEfGkM6NakcmjjA"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_OWduIO3WEfGkM6NakcmjjA" name="residentLookup" visibility="private" type="_Nc3UAO3TEfGkM6NakcmjjA"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_V4_EYO3WEfGkM6NakcmjjA" name="notificationHandler" visibility="private" type="_RqfyEO3TEfGkM6NakcmjjA"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_kDbJ0O3WEfGkM6NakcmjjA" name="registerParcels">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_0QvF8O3WEfGkM6NakcmjjA" name="labelImages">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_FBnpMO3XEfGkM6NakcmjjA" name="LiteralInteger1" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_FBnpMe3XEfGkM6NakcmjjA" name="LiteralUnlimitedNatural1" value="*"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_NP7HYO3XEfGkM6NakcmjjA" name="wardenId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_0V1L4O3XEfGkM6NakcmjjA" name="collectParcel">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_3qO74O3XEfGkM6NakcmjjA" name="parcelId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="__HwdYO3XEfGkM6NakcmjjA" name="qrToken">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_DbpUcO3YEfGkM6NakcmjjA" name="wardenId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_SVFN4O3YEfGkM6NakcmjjA" name="checkOverdueParcels">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_WYtbYO3YEfGkM6NakcmjjA" name="hallId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_ZICIYO3YEfGkM6NakcmjjA" name="thresholdDays">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_J6D7oO3TEfGkM6NakcmjjA" name="ParcelRepository">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_mW59cO3YEfGkM6NakcmjjA" name="saveParcel">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_ou4hcO3YEfGkM6NakcmjjA" name="parcel" type="_OhJbgO3TEfGkM6NakcmjjA"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_yHYh4O3YEfGkM6NakcmjjA" name="findParcelbyId">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_z-t28O3YEfGkM6NakcmjjA" name="parcelId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_-OwjYO3YEfGkM6NakcmjjA" name="result" type="_OhJbgO3TEfGkM6NakcmjjA" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_BX7TwO3ZEfGkM6NakcmjjA" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_BX_lMO3ZEfGkM6NakcmjjA" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_JTsQcO3ZEfGkM6NakcmjjA" name="findOverdueParcels" isQuery="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_Lvs_4O3ZEfGkM6NakcmjjA" name="hallId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_PnlQYO3ZEfGkM6NakcmjjA" name="thresholdDays">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_VccK8O3ZEfGkM6NakcmjjA" name="result" type="_OhJbgO3TEfGkM6NakcmjjA" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_YlBFcO3ZEfGkM6NakcmjjA" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_YlBFce3ZEfGkM6NakcmjjA" name="LiteralUnlimitedNatural1" value="*"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_MWrvEO3TEfGkM6NakcmjjA" name="OCRProcessor">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_iRH-YO3ZEfGkM6NakcmjjA" name="extractLabelText">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_mB6vcO3ZEfGkM6NakcmjjA" name="labelImage">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_rUzlYO3ZEfGkM6NakcmjjA" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_Nc3UAO3TEfGkM6NakcmjjA" name="ResidentLookup">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_zsrPQO3ZEfGkM6NakcmjjA" name="findResident" isQuery="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_2vlmoO3ZEfGkM6NakcmjjA" name="studentName">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_6GQAcO3ZEfGkM6NakcmjjA" name="roomNumber">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_8xYJ8O3ZEfGkM6NakcmjjA" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="__yLBcO3ZEfGkM6NakcmjjA" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="__yLBce3ZEfGkM6NakcmjjA" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_OhJbgO3TEfGkM6NakcmjjA" name="Parcel">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_vZE2oO3aEfGkM6NakcmjjA" name="parcelId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_6Z6t4O3aEfGkM6NakcmjjA" name="studentId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_9-4CYO3aEfGkM6NakcmjjA" name="hallId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_CBSH4O3bEfGkM6NakcmjjA" name="roomNumber" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_HZhX4O3bEfGkM6NakcmjjA" name="receivedAt" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_LUYD4O3bEfGkM6NakcmjjA" name="status" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_kLPoEu3hEfGkM6NakcmjjA" name="pickupToken" type="_PK9NgO3TEfGkM6NakcmjjA" association="_kLPBAO3hEfGkM6NakcmjjA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kLQPIO3hEfGkM6NakcmjjA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_kLQPIe3hEfGkM6NakcmjjA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_R9d-Ie3jEfGkM6NakcmjjA" name="collectionRecord" type="_QMaqgO3TEfGkM6NakcmjjA" association="_R9cwAO3jEfGkM6NakcmjjA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_R9d-Iu3jEfGkM6NakcmjjA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_R9d-I-3jEfGkM6NakcmjjA" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_4bQ98O3cEfGkM6NakcmjjA" name="markCollected"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="__32rUO3cEfGkM6NakcmjjA" name="isOverdue" isQuery="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_CKCwYO3dEfGkM6NakcmjjA" name="thresholdDays">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_Fcc8UO3dEfGkM6NakcmjjA" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_PK9NgO3TEfGkM6NakcmjjA" name="PickupToken">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Wku90O3bEfGkM6NakcmjjA" name="tokenValue" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_bZbb4O3bEfGkM6NakcmjjA" name="issuedAt" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_f5lNUO3bEfGkM6NakcmjjA" name="expiresAt" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_j3kF0O3bEfGkM6NakcmjjA" name="used" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_D3iCYO3cEfGkM6NakcmjjA" name="validateToken" isQuery="true">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_L3UjcO3cEfGkM6NakcmjjA" name="qrToken">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_P6Bj4O3cEfGkM6NakcmjjA" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_vknGUO3cEfGkM6NakcmjjA" name="markUsed"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_QMaqgO3TEfGkM6NakcmjjA" name="CollectionRecord">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_raqq4O3bEfGkM6NakcmjjA" name="recordId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wZQr0O3bEfGkM6NakcmjjA" name="parcelId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_zEb4oO3bEfGkM6NakcmjjA" name="wardenId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_34T3UO3bEfGkM6NakcmjjA" name="collectedAt" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_RqfyEO3TEfGkM6NakcmjjA" name="ParcelNotificationHandler">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Ib0X0O3aEfGkM6NakcmjjA" name="sendPickupNotification">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_Lc2f4O3aEfGkM6NakcmjjA" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_SHzU8O3aEfGkM6NakcmjjA" name="parcelId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_UfAc4O3aEfGkM6NakcmjjA" name="token" type="_PK9NgO3TEfGkM6NakcmjjA"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_hjvegO3aEfGkM6NakcmjjA" name="sendOverdueReminder">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_kxLq4O3aEfGkM6NakcmjjA" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_nGac4O3aEfGkM6NakcmjjA" name="parcelId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_WlWsEO3fEfGkM6NakcmjjA" client="_Ikgd8O3TEfGkM6NakcmjjA" supplier="_J6D7oO3TEfGkM6NakcmjjA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_cOrsEO3fEfGkM6NakcmjjA" client="_Ikgd8O3TEfGkM6NakcmjjA" supplier="_MWrvEO3TEfGkM6NakcmjjA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_jhdWIO3fEfGkM6NakcmjjA" client="_Ikgd8O3TEfGkM6NakcmjjA" supplier="_Nc3UAO3TEfGkM6NakcmjjA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_ujjxoO3fEfGkM6NakcmjjA" client="_Ikgd8O3TEfGkM6NakcmjjA" supplier="_RqfyEO3TEfGkM6NakcmjjA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_6NBIEO3fEfGkM6NakcmjjA" client="_J6D7oO3TEfGkM6NakcmjjA" supplier="_OhJbgO3TEfGkM6NakcmjjA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_D-QYoO3gEfGkM6NakcmjjA" client="_RqfyEO3TEfGkM6NakcmjjA" supplier="_PK9NgO3TEfGkM6NakcmjjA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_WVVdoO3gEfGkM6NakcmjjA" client="_Ikgd8O3TEfGkM6NakcmjjA" supplier="_OhJbgO3TEfGkM6NakcmjjA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_f6W3IO3gEfGkM6NakcmjjA" client="_48ayYOOYEfGYtJHM3BT1bw" supplier="_QMaqgO3TEfGkM6NakcmjjA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_3sVekO3gEfGkM6NakcmjjA" client="_Ikgd8O3TEfGkM6NakcmjjA" supplier="_PK9NgO3TEfGkM6NakcmjjA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_kLPBAO3hEfGkM6NakcmjjA" memberEnd="_kLPoEu3hEfGkM6NakcmjjA _kLQPIu3hEfGkM6NakcmjjA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kLPoEO3hEfGkM6NakcmjjA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_kLPoEe3hEfGkM6NakcmjjA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_kLQPIu3hEfGkM6NakcmjjA" name="parcel" type="_OhJbgO3TEfGkM6NakcmjjA" association="_kLPBAO3hEfGkM6NakcmjjA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_R9cwAO3jEfGkM6NakcmjjA" memberEnd="_R9d-Ie3jEfGkM6NakcmjjA _R9d-JO3jEfGkM6NakcmjjA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_R9dXEO3jEfGkM6NakcmjjA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_R9d-IO3jEfGkM6NakcmjjA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_R9d-JO3jEfGkM6NakcmjjA" name="parcel" type="_OhJbgO3TEfGkM6NakcmjjA" association="_R9cwAO3jEfGkM6NakcmjjA"/>
+  </packagedElement>
 </uml:Model>
